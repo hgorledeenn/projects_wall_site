@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,56 +11,96 @@
     <!-- 2. Link your JavaScript file -->
     <script src="script.js" defer></script>
 </head>
+
 <body>
     <div id="tile-wall"></div>
     <div class="container">
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1><h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1><h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
-        <h1>Hi.</h1>
+        <div class="project-list">
+
+            <!-- SNIPPET 1: Single Horizontal Photo -->
+            <a href="project-1.html" class="project-card">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-tr"></span>
+                <span class="tape tape-bl"></span>
+                <span class="tape tape-br"></span>
+
+                <h2 class="project-headline"><span class="headline-text">Project Title (1 Landscape Photo)</span></h2>
+                <p class="project-subhead">A short subhead describing what this project is and why you built it.</p>
+
+                <div class="card-photos photos-1-landscape">
+                    <img src="images/photo1.jpg" alt="Project screenshot">
+                </div>
+            </a>
+
+            <!-- SNIPPET 2: Single Vertical Photo -->
+            <a href="project-2.html" class="project-card">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-tr"></span>
+                <span class="tape tape-bl"></span>
+                <span class="tape tape-br"></span>
+
+                <h2 class="project-headline"><span class="headline-text">Project Title (1 Portrait Photo)</span></h2>
+                <p class="project-subhead">Great for mobile app screens, posters, or vertical photography.</p>
+
+                <div class="card-photos photos-1-portrait">
+                    <img src="images/photo1.jpg" alt="Vertical project photo">
+                </div>
+            </a>
+
+            <!-- SNIPPET 3: Two Photos Side-by-Side -->
+            <a href="project-3.html" class="project-card">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-tr"></span>
+                <span class="tape tape-bl"></span>
+                <span class="tape tape-br"></span>
+
+                <h2 class="project-headline"><span class="headline-text">Project Title (2 Side-by-Side Photos)</span></h2>
+                <p class="project-subhead">Works well for before-and-after shots or two vertical mobile screens.</p>
+
+                <div class="card-photos photos-2-side">
+                    <img src="images/photo1.jpg" alt="First photo">
+                    <img src="images/photo2.jpg" alt="Second photo">
+                </div>
+            </a>
+
+            <!-- SNIPPET 4: Three Photos (1 Large Feature + 2 Stacked) -->
+            <a href="project-4.html" class="project-card">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-tr"></span>
+                <span class="tape tape-bl"></span>
+                <span class="tape tape-br"></span>
+
+                <h2 class="project-headline"><span class="headline-text">Project Title (3 Photos Feature Grid)</span></h2>
+                <p class="project-subhead">Highlights one main vertical/square image alongside two detail shots.</p>
+
+                <div class="card-photos photos-3-feature">
+                    <img src="images/photo1.jpg" alt="Main feature photo">
+                    <img src="images/photo2.jpg" alt="Detail shot 1">
+                    <img src="images/photo3.jpg" alt="Detail shot 2">
+                </div>
+            </a>
+
+            <!-- SNIPPET 5: Three Photos in a Row -->
+            <a href="project-5.html" class="project-card">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-tr"></span>
+                <span class="tape tape-bl"></span>
+                <span class="tape tape-br"></span>
+
+                <h2 class="project-headline"><span class="headline-text">Project Title (3 Vertical Photos Row)</span></h2>
+                <p class="project-subhead">Ideal for showing three mobile screens or tall physical objects side-by-side.
+                </p>
+
+                <div class="card-photos photos-3-row">
+                    <img src="images/photo1.jpg" alt="Screen 1">
+                    <img src="images/photo2.jpg" alt="Screen 2">
+                    <img src="images/photo3.jpg" alt="Screen 3">
+                </div>
+            </a>
+
+        </div>
     </div>
+
 </body>
+
 </html>
